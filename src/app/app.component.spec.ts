@@ -1,10 +1,12 @@
 import { TestBed } from '@angular/core/testing';
 import { AppComponent } from './app.component';
+import { LoginComponentComponent } from './component/login-component/login-component.component';
+import { HomeComponentComponent } from './component/home-component/home-component.component';
 
 describe('AppComponent', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [AppComponent],
+      imports: [AppComponent, LoginComponentComponent, HomeComponentComponent],
     }).compileComponents();
   });
 
